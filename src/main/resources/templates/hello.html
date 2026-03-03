@@ -4,14 +4,94 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spring MVC Example Test</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #2563eb 0%, #10b981 55%, #ffffff 100%);
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .page {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .wave-image {
+            position: absolute;
+            top: -226px;
+            width: 220px;
+            height: auto;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            text-align: center;
+            min-width: 320px;
+        }
+
+        h1 {
+            margin-top: 0;
+            color: #1f2937;
+        }
+
+        p {
+            color: #374151;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+        }
+
+        input,
+        button {
+            padding: 8px 10px;
+            font-size: 14px;
+        }
+
+        input {
+            font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Times New Roman", serif;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
 </head>
 <body>
-<h1>Hello world!</h1>
-<p>The time on the server is <span th:text="${serverTime}">March 1, 2026 1:00:00 PM</span>.</p>
+<div class="page">
+    <img class="wave-image" src="/image.png" alt="Waving person" />
 
-<form action="/user" method="post">
-    <input type="text" name="name" placeholder="Enter your name" required>
-    <button type="submit">Login</button>
-</form>
+    <div class="box">
+        <h1>Hello world!</h1>
+        <p>The time on the server is <span th:text="${serverTime}">March 1, 2026 1:00:00 PM</span>.</p>
+
+        <form action="/user" method="post">
+            <input type="text" name="name" placeholder="Enter your name" required>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+</div>
 </body>
 </html>

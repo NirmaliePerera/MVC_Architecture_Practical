@@ -4,8 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spring MVC Example Test</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #2563eb 0%, #10b981 55%, #ffffff 100%);
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .page {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .wave-image {
+            position: absolute;
+            top: -225px;
+            width: 220px;
+            height: auto;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            text-align: center;
+            min-width: 300px;
+        }
+
+        h1 {
+            margin: 0;
+            color: #1f2937;
+        }
+    </style>
 </head>
 <body>
-<h1>Hi, <span th:text="${name}">User</span>!</h1>
+<div class="page">
+    <img class="wave-image" src="/image.png" alt="Waving person" />
+
+    <div class="box">
+        <h1>Hi, <span th:text="${name}">User</span>!</h1>
+    </div>
+</div>
 </body>
 </html>
